@@ -8,18 +8,18 @@
 ### Data Modeling
 
 Help
-Structs of strings to store different descriptions for each screen
+*Structs of strings to store different descriptions for each screen
 
 Settings
-Struct to store different starting notes
-Struct to store different intervals
-Boolean to turn background color on or off in the practice mode
-Struct to store different instrument sounds
+* Struct to store different starting notes
+* Struct to store different intervals
+* Boolean to turn background color on or off in the practice mode
+* Struct to store different instrument sounds
 
 
 Play
-Select Player
-Var for each player
+* Select Player
+** Var for each player
 Join Game
 Struct for Groups
 Struct for Game Center Friends
